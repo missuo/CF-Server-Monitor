@@ -34,6 +34,7 @@ const SERVERS_TABLE_SQL = `CREATE TABLE IF NOT EXISTS servers (
   region TEXT DEFAULT '',
   tags TEXT DEFAULT '',
   note TEXT DEFAULT '',
+  aff_url TEXT DEFAULT '',
   price TEXT DEFAULT '',
   billing_cycle TEXT DEFAULT 'month',
   auto_renewal TEXT DEFAULT '0',
@@ -385,6 +386,7 @@ const RICH_SERVER = {
   region: 'HK',
   tags: 'a,b',
   note: 'round trip',
+  aff_url: 'https://example.com/aff.php?aff=1',
   // 价格入库前统一走 normalizePrice（toFixed(2)），库里只会是这种格式
   price: '10.00',
   billing_cycle: 'month',
